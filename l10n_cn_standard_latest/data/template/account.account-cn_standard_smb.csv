@@ -65,7 +65,7 @@
 "account_1441_smb","1441","抵债资产","","False","asset_non_current","l10n_cn_standard_latest.tag23",""
 "account_1451_smb","1451","损余物资","","False","asset_non_current","l10n_cn_standard_latest.tag24",""
 "account_1461_smb","1461","融资租赁资产","","False","asset_non_current","l10n_cn_standard_latest.tag27",""
-"account_1471_smb","1471","存货跌价准备","","False","asset_non_current","",""
+"account_1471_smb","1471","存货跌价准备","","False","asset_current","",""
 "account_1501_smb","1501","债权投资","","False","asset_non_current","",""
 "account_1502_smb","1502","债权投资减值准备","","False","asset_non_current","",""
 "account_1503_smb","1503","其它债权投资","","False","asset_non_current","",""

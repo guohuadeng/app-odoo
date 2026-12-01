@@ -7,7 +7,7 @@
 
 {
     'name': '2027最新中国会计科目表 / Latest Chinese Accounting Chart',
-    'version': '20.0.26.11.18',
+    'version': '20.0.26.12.01',
     'author': 'odooai.cn',
     'category': 'Accounting/Localizations/Account Charts',
     'website': 'https://www.odooai.cn',
@@ -29,6 +29,7 @@
 10. Multi-Company Support.
 11. Full Version Support for Odoo 19,18,17,16,15,14,13,12, Enterprise and Community Edition.
 12. Full Open Source under LGPL-3 license.
+13. Aligned with the PRC VAT Law effective 2026-01-01: general rates 13%/9%/6%/0%, levy rates 3%/5%/1%, obsolete 10% rate archived.
 1. 2027 最新中国会计科目表，处理营改增后会计科目调整，处理五险一金及数字资产等新规后会计科目。更新至最新税率。
 2. 将菜单设置为"财务"。
 3. 补充分类及标签信息。
@@ -41,6 +42,7 @@
 10. 多公司支持。
 11. 全版本支持 Odoo 19,18,17,16,15,14,13,12，兼容企业版和社区版。
 12. 代码完全开源，基于 LGPL-3 协议。
+13. 对齐 2026-01-01 施行的《中华人民共和国增值税法》：一般计税 13%/9%/6%/0%，征收率 3%/5%/1%，10% 税率已停用。
     """,
     'depends': [
         'app_account_ztree',

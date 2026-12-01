@@ -42,8 +42,7 @@ class AccountChartTemplate(models.AbstractModel):
             # 默认销售预收款用 2203.02 服务的处理，每品类不同，故不在公司字段定义，原生是在品类中处理
             'property_account_downpayment_categ_id': 'account_2203',
             'property_account_prepay_categ_id': 'account_1123',
-            'property_tax_receivable_account_id': 'account_2221_1_5',
-            'property_tax_payable_account_id': 'account_2221_1_1',
+            # Odoo 20 已无 property_tax_receivable/payable 公司字段，税行科目在税项模板中设置
             # 库存相关科目
             'property_stock_account_input_categ_id': 'account_1401',
             # 出库科目：发出商品，关闭自动存货凭证时 property_stock_account_output_categ_id 是无效的
@@ -89,6 +88,14 @@ class AccountChartTemplate(models.AbstractModel):
                 'cash_account_code_prefix': '1001',
                 'bank_account_code_prefix': '1002',
                 'transfer_account_code_prefix': '1003',
+                # Odoo 20：客户默认应收/应付科目改为公司字段（company_default_for 同步 ir.default），
+                # 旧版顶层 property_account_receivable_id/payable_id 在 v20 不再生效
+                'receivable_account_id': 'account_1122_smb',
+                'payable_account_id': 'account_2202_smb',
+                # 产品品类默认收入/费用/库存计价科目，同样改为公司字段
+                'income_account_id': 'account_6001_smb',
+                'expense_account_id': 'account_6401_smb',
+                'account_stock_valuation_id': 'account_1405_01_smb',
                 'account_default_pos_receivable_account_id': 'account_1124_smb',
                 # 默认销项按现行小规模 1% 征收率（价内税），采购侧不抵扣
                 'account_sale_tax_id': 'l10n_cn_smb_sale_1_included',
@@ -136,6 +143,14 @@ class AccountChartTemplate(models.AbstractModel):
                 'cash_account_code_prefix': '1001',
                 'bank_account_code_prefix': '1002',
                 'transfer_account_code_prefix': '1003',
+                # Odoo 20：客户默认应收/应付科目改为公司字段（company_default_for 同步 ir.default），
+                # 旧版顶层 property_account_receivable_id/payable_id 在 v20 不再生效
+                'receivable_account_id': 'account_1122',
+                'payable_account_id': 'account_2202',
+                # 产品品类默认收入/费用/库存计价科目，同样改为公司字段
+                'income_account_id': 'account_6001',
+                'expense_account_id': 'account_6401',
+                'account_stock_valuation_id': 'account_1405_01',
                 'account_default_pos_receivable_account_id': 'account_1124',
                 # todo: 以下很多未生效
                 # 以外贸为基准，销售或进口货物的，无另有规定时，按13%
