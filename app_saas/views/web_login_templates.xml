@@ -6,20 +6,31 @@
         <xpath expr="//div[hasclass('o_login_auth')]" position="after">
             <t t-if="debug" position="move"/>
         </xpath>
-        <!-- 登录页标记变量：让 OAuth 分隔符"- 或 -"显示在按钮下方而非上方 -->
-        <xpath expr="//div[hasclass('oe_login_buttons')]" position="before">
-            <t t-set="oauth_separator_below" t-value="True"/>
-        </xpath>
     </template>
 
     <!-- 登录页 /web/login：OAuth 登录块放在 <form> 之外。
          v18 的 web.user_switch 在存在多个历史登录用户时会隐藏整个 form（加 d-none），
          o_login_auth 原先挂在 form 内的 oe_login_buttons 下，会随表单一起隐藏，
          导致「选择用户」界面看不到社交登录列表。
-         移到 form 之后，「选择用户」与密码表单两种界面都显示 OAuth 登录入口。 -->
+         移到 form 之后，「选择用户」与密码表单两种界面都显示 OAuth 登录入口。
+         外层容器带 oe_login_form class，与登录表单/「选择用户」列表共用同一套宽度规则
+         （website 300px 上限、social_login flex、app_login_mobile 小屏 90%），保证上下同宽。
+         密码标签行（密码 / 重置密码 / 选择用户）整行一并搬到 OAuth 块下方，
+         表单里只留账号、密码输入框与登录按钮；「选择用户」按钮由 web.user_switch
+         按 label.form-label 门户注入，标签搬到哪里都跟着走。
+         注意：position="move" 只对定位节点的直接子节点生效，
+         因此分两条 xpath：先插入空容器，再把 o_login_auth 与标签行 move 进容器。 -->
     <template id="login_oauth_outside_form" inherit_id="web.login" name="app_saas Login: OAuth outside form">
         <xpath expr="//form[contains(@t-attf-class, 'oe_login_form')]" position="after">
+            <div class="oe_login_form o_saas_login_oauth" id="o_saas_login_oauth_wrap"/>
+        </xpath>
+        <xpath expr="//div[@id='o_saas_login_oauth_wrap']" position="inside">
             <div class="o_login_auth" position="move"/>
+            <label for="password" position="move"/>
+        </xpath>
+        <!-- 搬下来的标签行与上方"- 或 -"拉开间距 -->
+        <xpath expr="//label[@for='password']" position="attributes">
+            <attribute name="class" add="mt-2" separator=" "/>
         </xpath>
     </template>
 
@@ -41,16 +52,10 @@
             <attribute name="class" add="pt-4" separator=" "/>
         </xpath>
     </template>
-
-    <!-- OAuth 提供商块：分隔符"- 或 -"支持通过 oauth_separator_below 变量切换到块下方 -->
-    <template id="providers_separator_below" inherit_id="auth_oauth.providers" name="app_saas OAuth Providers separator position">
-        <xpath expr="//em" position="replace">
-            <em t-if="not oauth_separator_below"
-                t-attf-class="d-block text-center text-muted small my-#{len(providers) if len(providers) &lt; 3 else 3}">- or -</em>
-        </xpath>
+    <!-- OAuth 提供商块：分隔符"- 或 -"排在提供商列表下方（列表在上，与 v18 默认顺序相反） -->
+    <template id="providers_separator_below" inherit_id="auth_oauth.providers" name="app_saas OAuth Providers separator below">
         <xpath expr="//div[hasclass('o_auth_oauth_providers')]" position="after">
-            <em t-if="oauth_separator_below"
-                t-attf-class="d-block text-center text-muted small my-#{len(providers) if len(providers) &lt; 3 else 3}">- or -</em>
+            <xpath expr="//em" position="move"/>
         </xpath>
     </template>
 </odoo>

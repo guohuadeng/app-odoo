@@ -8,6 +8,14 @@ from odoo import models
 _logger = logging.getLogger(__name__)
 
 DB_TOKEN_KEY = 'app_saas_db_token'
+TUNNEL_KEY = 'app_saas.cloud_tunnel_key'
+# agent 回报的陈旧状态展示：克隆库会继承原库的在线假象，一并清空，
+# 待新库自己的 agent 首次回报后重新写入。
+TUNNEL_STATUS_KEYS = (
+    'app_saas.cloud_tunnel_status',
+    'app_saas.cloud_tunnel_last_seen',
+    'app_saas.cloud_tunnel_last_error',
+)
 
 
 class IrConfigParameter(models.Model):
@@ -36,10 +44,10 @@ class IrConfigParameter(models.Model):
         """克隆/初始化数据库时，清空继承自原库的实例级凭据与身份。
 
         - app_saas_db_token：实例令牌（与 oauth provider 的 client_secret 同一值）
+        - app_saas.cloud_tunnel_key：历史路由键参数（已废弃，路由固定用 database.uuid）
+        - app_saas.cloud_tunnel_status/last_seen/last_error：agent 回报的陈旧状态展示
 
         都按“有值才清”处理，避免在新库上留下空参数行或多余写库。
-        注：18 版 app_saas 无云通道（cloud_tunnel_*）设置，也无 app_saas_tunnel
-        模块，故只清实例令牌；隧道相关 key 的重置仅在 20 版。
         """
         cleared = []
 
@@ -58,6 +66,16 @@ class IrConfigParameter(models.Model):
         if provider_token:
             provider.write({'client_secret': False})
             cleared.append('auth.oauth.provider.client_secret')
+
+        tunnel_key = self.sudo().get_param(TUNNEL_KEY)
+        if tunnel_key:
+            self.sudo().set_param(TUNNEL_KEY, False)
+            cleared.append(TUNNEL_KEY)
+
+        for key in TUNNEL_STATUS_KEYS:
+            if self.sudo().get_param(key):
+                self.sudo().set_param(key, False)
+                cleared.append(key)
 
         if cleared:
             _logger.info(
