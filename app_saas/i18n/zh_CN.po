@@ -41,6 +41,11 @@ msgid "Apply Support"
 msgstr "申请支持"
 
 #. module: app_saas
+#: model:ir.model.fields,help:app_saas.field_res_config_settings__cloud_tunnel_url
+msgid "Base URL of the cloud hub, e.g. https://www.odooapp.cn"
+msgstr "云端 hub 的基础地址，例如 https://www.odooapp.cn"
+
+#. module: app_saas
 #: model_terms:ir.ui.view,arch_db:app_saas.error_submit_wizard_form
 msgid "Cancel"
 msgstr "取消"
@@ -58,9 +63,34 @@ msgid "Cloud DB Token"
 msgstr "实例令牌"
 
 #. module: app_saas
+#: model_terms:ir.ui.view,arch_db:app_saas.app_res_config_settings_view_form
+msgid "Cloud Tunnel"
+msgstr "云端通道"
+
+#. module: app_saas
+#: model:ir.model.fields,field_description:app_saas.field_res_config_settings__cloud_tunnel_key
+msgid "Cloud Tunnel Key"
+msgstr "通道路由键"
+
+#. module: app_saas
+#: model:ir.model.fields,field_description:app_saas.field_res_config_settings__cloud_tunnel_status
+msgid "Cloud Tunnel Status"
+msgstr "云端通道状态"
+
+#. module: app_saas
+#: model:ir.model.fields,field_description:app_saas.field_res_config_settings__cloud_tunnel_url
+msgid "Cloud Tunnel URL"
+msgstr "云端地址"
+
+#. module: app_saas
 #: model:ir.model,name:app_saas.model_res_config_settings
 msgid "Config Settings"
 msgstr "设置"
+
+#. module: app_saas
+#: model:ir.model.fields.selection,name:app_saas.selection__res_config_settings__cloud_tunnel_status__connecting
+msgid "Connecting"
+msgstr "连接中"
 
 #. module: app_saas
 #: model:ir.model.fields,field_description:app_saas.field_error_submit_wizard__create_uid
@@ -83,9 +113,30 @@ msgid "Database UUID of the current instance of Odoo"
 msgstr ""
 
 #. module: app_saas
+#: model:ir.model.fields.selection,name:app_saas.selection__res_config_settings__cloud_tunnel_status__disabled
+msgid "Disabled"
+msgstr "已停用"
+
+#. module: app_saas
 #: model:ir.model.fields,field_description:app_saas.field_error_submit_wizard__display_name
 msgid "Display Name"
 msgstr ""
+
+#. module: app_saas
+#: model:ir.model.fields,field_description:app_saas.field_res_config_settings__is_cloud_tunnel_enabled
+#: model_terms:ir.ui.view,arch_db:app_saas.app_res_config_settings_view_form
+msgid "Enable Cloud Tunnel"
+msgstr "启用云端通道"
+
+#. module: app_saas
+#: model:ir.model.fields,help:app_saas.field_res_config_settings__is_cloud_tunnel_enabled
+msgid "Enable the outbound cloud tunnel. When off, the tunnel agent disconnects and the bridge refuses new keys."
+msgstr "启用出站云端通道。关闭后 agent 断开连接，桥接不再签发新 Key。"
+
+#. module: app_saas
+#: model:ir.model.fields.selection,name:app_saas.selection__res_config_settings__cloud_tunnel_status__error
+msgid "Error"
+msgstr "错误"
 
 #. module: app_saas
 #: model:ir.model.fields,field_description:app_saas.field_error_submit_wizard__error_report_url
@@ -138,6 +189,16 @@ msgid "Issue URL where the error occurred"
 msgstr ""
 
 #. module: app_saas
+#: model:ir.model.fields,field_description:app_saas.field_res_config_settings__cloud_tunnel_last_error
+msgid "Last Error"
+msgstr "最近错误"
+
+#. module: app_saas
+#: model:ir.model.fields,field_description:app_saas.field_res_config_settings__cloud_tunnel_last_seen
+msgid "Last Seen"
+msgstr "最后心跳"
+
+#. module: app_saas
 #: model:ir.model.fields,field_description:app_saas.field_error_submit_wizard__write_uid
 msgid "Last Updated by"
 msgstr ""
@@ -148,9 +209,19 @@ msgid "Last Updated on"
 msgstr ""
 
 #. module: app_saas
+#: model:ir.model.fields,help:app_saas.field_res_config_settings__cloud_tunnel_last_seen
+msgid "Last heartbeat received from the tunnel agent."
+msgstr "隧道 agent 最后一次心跳时间。"
+
+#. module: app_saas
 #: model:ir.model.fields,help:app_saas.field_error_submit_wizard__submit_login
 msgid "Login ID of the user submitting the error report"
 msgstr ""
+
+#. module: app_saas
+#: model:ir.model.fields,help:app_saas.field_res_config_settings__cloud_tunnel_last_error
+msgid "Most recent error reported by the tunnel agent."
+msgstr "隧道 agent 最近上报的错误。"
 
 #. module: app_saas
 #: model:ir.model.fields,field_description:app_saas.field_auth_oauth_provider__user_template_id
@@ -168,9 +239,24 @@ msgid "Odoo Version"
 msgstr "Odoo版本"
 
 #. module: app_saas
+#: model:ir.model.fields.selection,name:app_saas.selection__res_config_settings__cloud_tunnel_status__offline
+msgid "Offline"
+msgstr "离线"
+
+#. module: app_saas
+#: model:ir.model.fields.selection,name:app_saas.selection__res_config_settings__cloud_tunnel_status__online
+msgid "Online"
+msgstr "在线"
+
+#. module: app_saas
 #: model_terms:ir.ui.view,arch_db:app_saas.app_res_config_settings_view_form
 msgid "Or get the app from"
 msgstr "您可以在此获取本应用模块"
+
+#. module: app_saas
+#: model_terms:ir.ui.view,arch_db:app_saas.app_res_config_settings_view_form
+msgid "Outbound tunnel to the cloud hub. The tunnel agent connects from this server to the cloud, no inbound port required."
+msgstr "出站连接云端 hub。隧道 agent 从本服务器主动外连云端，无需开放入站端口。"
 
 #. module: app_saas
 #: model:ir.model.fields.selection,name:app_saas.selection__error_submit_wizard__submit_type__public
@@ -182,6 +268,11 @@ msgstr "公开"
 #: code:addons/app_saas/static/src/xml/error_dialog_extend.xml:0
 msgid "Report this error to OdooAi.cn for support Via Ai Passport"
 msgstr "使用Ai通行证提交报错信息到OdooAi.cn"
+
+#. module: app_saas
+#: model:ir.model.fields,help:app_saas.field_res_config_settings__cloud_tunnel_key
+msgid "Routing key of this instance on the cloud hub. Always the database UUID (oauth2.client.client_id on the cloud side)."
+msgstr "本实例在云端 hub 的路由键，固定取数据库 UUID，与云端 oauth2.client.client_id 一致。"
 
 #. module: app_saas
 #: model:ir.model.fields,field_description:app_saas.field_res_config_settings__module_app_cn_po
