@@ -39,8 +39,10 @@ class AccountChartTemplate(models.AbstractModel):
             'property_account_payable_id': 'account_2202',
             'property_account_income_categ_id': 'account_6001',
             'property_account_expense_categ_id': 'account_6401',
-            # 默认销售预收款用 2203.02 服务的处理，每品类不同，故不在公司字段定义，原生是在品类中处理
-            'property_account_downpayment_categ_id': 'account_2203',
+            # Odoo 20 预收发票贷方取公司级 downpayment_account_id（原 property_account_downpayment_categ_id 在 v20 已失效）
+            # 初始化按商品类落到 2205.01（多数企业以卖货为主）；服务为主的账套改成 2205.02
+            # 商品与服务都有的，保留 2205.01 或改回一级 2205，再用财务位置把 2205 映射到 2205.01 / 2205.02
+            'downpayment_account_id': 'account_2205_01',
             'property_account_prepay_categ_id': 'account_1123',
             # Odoo 20 已无 property_tax_receivable/payable 公司字段，税行科目在税项模板中设置
             # 库存相关科目
@@ -69,8 +71,9 @@ class AccountChartTemplate(models.AbstractModel):
             'property_account_payable_id': 'account_2202_smb',
             'property_account_income_categ_id': 'account_6001_smb',
             'property_account_expense_categ_id': 'account_6401_smb',
-            'property_account_downpayment_categ_id': 'account_2203_smb',
             'property_account_prepay_categ_id': 'account_1123_smb',
+            # 小企业会计准则：预收走 2203 预收账款，初始化按商品类落到 2203.01（服务为主改 2203.02）
+            'downpayment_account_id': 'account_2203_01_smb',
             # 小规模不抵扣进项，税额统一挂销项税额 / 未交增值税
             'property_tax_receivable_account_id': 'account_2221_01_05_smb',
             'property_tax_payable_account_id': 'account_2221_02_smb',

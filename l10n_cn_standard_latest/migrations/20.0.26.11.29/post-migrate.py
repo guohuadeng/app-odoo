@@ -95,18 +95,50 @@ def _create_missing_records(chart, data):
 
     直接整体重放 chart data 会给存量税项追加一套税额行（CSV 生成的是
     create 指令），所以这里按 xmlid 过滤，只补新增记录。
+
+    account.account 额外按编码兜底：历史库里有科目是手工建的、没有 xmlid，
+    按 xmlid 判断会认为缺失，再建就撞「科目编码必须唯一」。这里先按编码找，
+    找到就补 xmlid 关联（认领），不再重复创建。
     """
     missing = {}
+    adopted = 0
     for model in _MISSING_MODELS:
-        values = {
-            xmlid: template
-            for xmlid, template in (data.get(model) or {}).items()
-            if not chart.ref(xmlid, raise_if_not_found=False)
-        }
+        values = {}
+        for xmlid, template in (data.get(model) or {}).items():
+            if chart.ref(xmlid, raise_if_not_found=False):
+                continue
+            if model == 'account.account':
+                code = template.get('code')
+                existing = (
+                    chart.env['account.account'].search([('code', '=', code)], limit=1)
+                    if code else chart.env['account.account']
+                )
+                if existing:
+                    _adopt_existing(chart, xmlid, existing)
+                    adopted += 1
+                    continue
+            values[xmlid] = template
         if values:
             missing[model] = values
     if missing:
         chart._load_data(missing)
+    if adopted:
+        _logger.info('cn_standard: adopted %s existing account(s) by code.', adopted)
+
+
+def _adopt_existing(chart, xmlid, account):
+    """给手工建的同编码科目补上科目表 xmlid（account.<公司id>_<xmlid>）。"""
+    full = chart.company_xmlid(xmlid)
+    module, name = full.split('.', 1)
+    chart.env['ir.model.data'].create({
+        'module': module,
+        'name': name,
+        'model': 'account.account',
+        'res_id': account.id,
+        'noupdate': True,
+    })
+    _logger.info('cn_standard: adopted existing account %s (%s) as %s',
+                 account.display_name, account.code, full)
 
 
 def _apply_translations(chart, data, company):
