@@ -92,7 +92,7 @@ def _create(acc, code, name, parent):
 
 def _ensure_downpayment(company, acc, code):
     """公司预收款科目为空时补默认值（商品类明细），已配置的不覆盖。"""
-    if hasattr(company, 'downpayment_account_id') and company.downpayment_account_id:
+    if not(hasattr(company, 'downpayment_account_id') and company.downpayment_account_id):
         return
     account = _find(acc, code)
     if account:
