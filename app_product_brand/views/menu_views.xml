@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--品牌管理-->
+    <menuitem id="menu_product_variants_brand_groups" name="Brand Management"
+              parent="stock.menu_stock_config_settings" sequence="4" groups="product.group_product_variant"/>
+    <!--品牌档案-->
+    <menuitem id="menu_product_variants_value_brand"
+              action="action_product_variants_value_brand"
+              parent="menu_product_variants_brand_groups" sequence="41"/>
+</odoo>

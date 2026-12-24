@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- 品牌属性: 复用原生 product.pa_brand -->
+        <record id="product.pa_brand" model="product.attribute">
+            <field name="ref">brand</field>
+            <field name="show_in_tree" eval="True"/>
+            <field name="show_in_form">left</field>
+            <field name="map_field" ref="app_product_brand.field_product_product__product_brand_id"/>
+        </record>
+    </data>
+</odoo>

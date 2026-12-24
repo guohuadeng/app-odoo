@@ -1,0 +1,112 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* app_product_brand
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 15:00+0000\n"
+"PO-Revision-Date: 2026-12-24 15:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_template__brand_count
+msgid "# Brand"
+msgstr "#品牌"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_product__product_brand_id
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_form_view
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+msgid "Brand"
+msgstr "品牌"
+
+#. module: app_product_brand
+#: model:ir.ui.menu,name:app_product_brand.menu_product_variants_brand_groups
+msgid "Brand Management"
+msgstr "品牌管理"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+msgid "Brand Name"
+msgstr "品牌名称"
+
+#. module: app_product_brand
+#: model:ir.actions.act_window,name:app_product_brand.action_product_variants_value_brand
+#: model:ir.ui.menu,name:app_product_brand.menu_product_variants_value_brand
+msgid "Brand Values"
+msgstr "品牌档案"
+
+#. module: app_product_brand
+#. odoo-python
+#: code:addons/app_product_brand/models/product_attribute.py:0
+msgid "You cannot delete System Attribute!"
+msgstr "系统属性不可删除！"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_template__brand_ids
+msgid "Valid Product Brand"
+msgstr "有效产品品牌"
+
+#. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_product_attribute
+msgid "Product Attribute"
+msgstr "产品属性"
+
+#. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_product_product
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_search_view_brand
+msgid "Product Brand"
+msgstr "产品品牌"
+
+#. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_product_template
+msgid "Product Template"
+msgstr "产品"
+
+#. module: app_product_brand
+#. odoo-python
+#: model:ir.model.fields,help:app_product_brand.field_product_product__product_brand_id
+msgid "Select a brand for this product."
+msgstr "为产品选择一个品牌。"
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_attribute_value_brand_search
+msgid "Search Brand Values"
+msgstr "搜索品牌"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+msgid "Variant Brand Values"
+msgstr "产品品牌档案"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_attribute_value_brand_search
+msgid "Name and Reference"
+msgstr "名称和参考"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_attribute_value_brand_search
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+msgid "Attribute"
+msgstr "规格属性"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+msgid "Sequence"
+msgstr "排序"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+msgid "Reference"
+msgstr "参考"
+
+#. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_product_attribute_value
+msgid "Attribute Value"
+msgstr "属性值"

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!--产品list，品牌映射字段列-->
+        <record id="app_product_product_tree_view_brand" model="ir.ui.view">
+            <field name="name">app.product.product.tree.brand</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_product_tree_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='product_template_variant_value_ids']" position="before">
+                    <field name="product_brand_id"
+                           context="{'show_attribute': False}"
+                           options="{'no_create':True,'no_open':True}"
+                           optional="show"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="app_product_product_form_view_brand" model="ir.ui.view">
+            <field name="name">app.product.product.form.brand</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="app_product_variant_pro.app_product_normal_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='product_template_variant_value_ids']" position="after">
+                    <field name="product_brand_id" context="{'show_attribute': False}"
+                           options="{'no_create':True,'no_open':True}"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="app_product_search_view_brand" model="ir.ui.view">
+            <field name="name">app.product.product.search.brand</field>
+            <field name="model">product.product</field>
+            <field name="inherit_id" ref="product.product_search_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='categ_id']" position="after">
+                    <field name="product_brand_id"/>
+                </xpath>
+                <xpath expr="//group" position="inside">
+                    <filter string="Product Brand" name="groupby_product_brand_id"
+                            context="{'group_by':'product_brand_id'}"/>
+                </xpath>
+                <xpath expr="//searchpanel" position="inside">
+                    <field name="product_brand_id"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>
