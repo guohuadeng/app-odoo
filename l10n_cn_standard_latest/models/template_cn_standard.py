@@ -25,7 +25,7 @@ class AccountChartTemplate(models.AbstractModel):
         # coa会计科目级，覆盖设置
         # 中国：小企业默认不给开 盎格鲁撒克逊会计，不开权责。  大企业关闭盎格鲁撒克逊会计（=不自动在销售出库时结转成本），用存货成本账+月结时结转出库成本处理
         return {
-            'name': _('2027中国企业会计科目表-odoo20'),
+            'name': _('2027中国企业会计科目表-企业会计准则'),
             'code_digits': 4,
             # 不做存货账：关闭，小企业让其关闭开启，实际因为不开存货成本账，开启也无用.
             'anglo_saxon_accounting': False,
@@ -60,7 +60,7 @@ class AccountChartTemplate(models.AbstractModel):
         # 小规模纳税人：科目结构与一般纳税人一致，去掉进项抵扣相关明细，税项用征收率
         # 科目表标识 code = cn_standard_smb（科目编码保持 4 位不变，模板记录 id 加 _smb 后缀）
         return {
-            'name': _('2027中国企业会计科目表-小规模纳税人'),
+            'name': _('2027中国企业会计科目表-小企业会计准则'),
             'code_digits': 4,
             'anglo_saxon_accounting': False,
             'use_storno_accounting': False,
