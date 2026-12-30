@@ -48,6 +48,7 @@
         'views/product_brand_views.xml',
         'views/product_template_views.xml',
         'views/product_product_views.xml',
+        'views/menu_views.xml',
         'report/sale_report_views.xml',
         'report/purchase_report_views.xml',
         # v20：权限 CSV 统一为 ir.access 格式，放在 data 最后（此时模型与权限组均已就位）

@@ -16,7 +16,6 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: app_product_brand
-#: model:ir.actions.act_window,name:app_product_brand.action_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_product__product_brand_id
 #: model:ir.model.fields,field_description:app_product_brand.field_product_template__product_brand_id
 #: model:ir.model.fields,field_description:app_product_brand.field_sale_order_line__product_brand_id
@@ -120,6 +119,7 @@ msgid "Product Brand"
 msgstr "产品品牌"
 
 #. module: app_product_brand
+#: model:ir.actions.act_window,name:app_product_brand.action_product_brand
 #: model:ir.ui.menu,name:app_product_brand.menu_product_brand
 msgid "Product Brands"
 msgstr "产品品牌"

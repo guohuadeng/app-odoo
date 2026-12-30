@@ -102,16 +102,8 @@
     </record>
 
     <record model="ir.actions.act_window" id="action_product_brand">
-        <field name="name">Brand</field>
+        <field name="name">Product Brands</field>
         <field name="res_model">product.brand</field>
         <field name="view_mode">list,kanban,form</field>
     </record>
-
-    <!-- v20：销售配置下原 sale.prod_config_main 菜单已删除，产品相关配置统一挂到 sale.product_menu_catalog -->
-    <menuitem
-        name="Product Brands"
-        id="menu_product_brand"
-        action="action_product_brand"
-        parent="sale.product_menu_catalog"
-        sequence="35"/>
 </odoo>
