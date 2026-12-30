@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 15:00+0000\n"
-"PO-Revision-Date: 2026-12-24 15:00+0000\n"
+"POT-Creation-Date: 2026-12-30 10:00+0000\n"
+"PO-Revision-Date: 2026-12-30 10:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -16,53 +16,112 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: app_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_product_template__brand_count
-msgid "# Brand"
-msgstr "#品牌"
-
-#. module: app_product_brand
+#: model:ir.actions.act_window,name:app_product_brand.action_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_product__product_brand_id
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_form_view
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+#: model:ir.model.fields,field_description:app_product_brand.field_product_template__product_brand_id
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_order_line__product_brand_id
+#: model_terms:ir.ui.view,arch_db:app_product_brand.product_template_form_brand_add
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_template_search_brand
 msgid "Brand"
 msgstr "品牌"
 
 #. module: app_product_brand
-#: model:ir.ui.menu,name:app_product_brand.menu_product_variants_brand_groups
-msgid "Brand Management"
-msgstr "品牌管理"
-
-#. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__name
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_form
 msgid "Brand Name"
 msgstr "品牌名称"
 
 #. module: app_product_brand
-#: model:ir.actions.act_window,name:app_product_brand.action_product_variants_value_brand
-#: model:ir.ui.menu,name:app_product_brand.menu_product_variants_value_brand
-msgid "Brand Values"
-msgstr "品牌档案"
+#: model:ir.actions.act_window,name:app_product_brand.action_open_brand_products
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__product_ids
+msgid "Brand Products"
+msgstr "品牌产品"
 
 #. module: app_product_brand
-#. odoo-python
-#: code:addons/app_product_brand/models/product_attribute.py:0
-msgid "You cannot delete System Attribute!"
-msgstr "系统属性不可删除！"
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__create_uid
+msgid "Created by"
+msgstr "创建者"
 
 #. module: app_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_product_template__brand_ids
-msgid "Valid Product Brand"
-msgstr "有效产品品牌"
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__create_date
+msgid "Created on"
+msgstr "创建时间"
 
 #. module: app_product_brand
-#: model:ir.model,name:app_product_brand.model_product_attribute
-msgid "Product Attribute"
-msgstr "产品属性"
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__description
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_form
+msgid "Description"
+msgstr "说明"
 
 #. module: app_product_brand
-#: model:ir.model,name:app_product_brand.model_product_product
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_search_view_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__sequence
+msgid "Determine the display order"
+msgstr "确定显示顺序，值越小越靠前"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__id
+msgid "ID"
+msgstr ""
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand____last_update
+msgid "Last Modified on"
+msgstr "最后更改日"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__write_uid
+msgid "Last Updated by"
+msgstr "最后更新者"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__write_date
+msgid "Last Updated on"
+msgstr "更新时间"
+
+#. module: app_product_brand
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_kanban
+msgid "Logo"
+msgstr ""
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__logo
+msgid "Logo File"
+msgstr "Logo文件"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__products_count
+msgid "Number of products"
+msgstr "产品数量"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_unread_counter
+msgid "Number of unread messages"
+msgstr ""
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__partner_id
+msgid "Partner"
+msgstr "业务伙伴"
+
+#. module: app_product_brand
+#: model:ir.actions.act_window,name:app_product_brand.action_open_single_product_brand
+#: model:ir.model,name:app_product_brand.model_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_report__product_brand_id
+#: model:ir.model.fields,field_description:app_product_brand.field_purchase_report__product_brand_id
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_view_order_product_search
+#: model_terms:ir.ui.view,arch_db:app_product_brand.product_brand_search_form_view
+#: model_terms:ir.ui.view,arch_db:app_product_brand.app_view_purchase_order_search
 msgid "Product Brand"
+msgstr "产品品牌"
+
+#. module: app_product_brand
+#: model:ir.ui.menu,name:app_product_brand.menu_product_brand
+msgid "Product Brands"
 msgstr "产品品牌"
 
 #. module: app_product_brand
@@ -71,42 +130,44 @@ msgid "Product Template"
 msgstr "产品"
 
 #. module: app_product_brand
-#. odoo-python
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_form
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_kanban
+msgid "Products"
+msgstr "产品"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_sale_report
+msgid "Sales Analysis Report"
+msgstr "销售分析报告"
+
+#. module: app_product_brand
 #: model:ir.model.fields,help:app_product_brand.field_product_product__product_brand_id
-msgid "Select a brand for this product."
-msgstr "为产品选择一个品牌。"
-#. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_attribute_value_brand_search
-msgid "Search Brand Values"
-msgstr "搜索品牌"
+#: model:ir.model.fields,help:app_product_brand.field_product_template__product_brand_id
+#: model:ir.model.fields,help:app_product_brand.field_sale_order_line__product_brand_id
+msgid "Select a brand for this product"
+msgstr "为产品选择一个品牌"
 
 #. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
-msgid "Variant Brand Values"
-msgstr "产品品牌档案"
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__partner_id
+msgid "Select a partner for this brand if any."
+msgstr "为品牌选择一个供应商"
 
 #. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_attribute_value_brand_search
-msgid "Name and Reference"
-msgstr "名称和参考"
-
-#. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_product_attribute_value_brand_search
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
-msgid "Attribute"
-msgstr "规格属性"
-
-#. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__sequence
 msgid "Sequence"
 msgstr "排序"
 
 #. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.app_variants_brand_tree_view
-msgid "Reference"
-msgstr "参考"
-
-#. module: app_product_brand
-#: model:ir.model,name:app_product_brand.model_product_attribute_value
-msgid "Attribute Value"
-msgstr "属性值"
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_tree
+msgid "product.brand"
+msgstr "产品.品牌"
