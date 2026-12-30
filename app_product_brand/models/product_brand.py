@@ -27,7 +27,7 @@ class ProductBrand(models.Model):
         ondelete='set null'
     )
     logo = fields.Binary('Logo File', attachment=True)
-    product_ids = fields.One2many(
+    product_tmpl_ids = fields.One2many(
         'product.template',
         'product_brand_id',
         string='Brand Products',
@@ -38,7 +38,7 @@ class ProductBrand(models.Model):
     )
     sequence = fields.Integer('Sequence', help="Determine the display order", default=10)
 
-    @api.depends('product_ids')
+    @api.depends('product_tmpl_ids')
     def _compute_products_count(self):
         for brand in self:
-            brand.products_count = len(brand.product_ids)
+            brand.products_count = len(brand.product_tmpl_ids)

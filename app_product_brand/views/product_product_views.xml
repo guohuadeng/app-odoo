@@ -8,7 +8,7 @@
         <field name="inherit_id" ref="product.product_product_tree_view" />
         <field name="arch" type="xml">
             <field name="name" position="after">
-                <field name="product_brand_id"/>
+                <field name="product_brand_id" optional="show"/>
             </field>
         </field>
     </record>
