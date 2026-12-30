@@ -4,16 +4,78 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 20.0\n"
+"Project-Id-Version: Odoo Server 20.0+ai-20261008\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 10:00+0000\n"
-"PO-Revision-Date: 2026-12-30 10:00+0000\n"
+"POT-Creation-Date: 2026-12-30 12:59+0000\n"
+"PO-Revision-Date: 2026-12-30 12:59+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
-"Plural-Forms: \n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: app_product_brand
+#: model:ir.module.module,description:base.module_app_product_brand
+msgid ""
+"\n"
+"1. Product brand model (product.brand): name, logo, description, partner, products count.\n"
+"2. Brand field on product template (SPU), shown in product list/kanban/search/form views.\n"
+"3. Brand recorded on sale order line and group by brand in Sales / Purchase analysis reports.\n"
+"4. On install, the native Brand product attribute (product.pa_brand) is archived automatically.\n"
+"5. Multi-language Support. Multi-Company Support.\n"
+"6. Support Odoo 20,19,18,17,16,15,14,13,12, Enterprise and Community Edition.\n"
+"\n"
+"1. 独立品牌档案 product.brand：品牌名称、Logo、说明、业务伙伴、品牌产品数量\n"
+"2. 产品模板SPU增加品牌字段，产品列表/看板/搜索/表单视图显示与分组\n"
+"3. 销售订单行记录品牌，销售分析、采购分析报表支持按品牌分组统计\n"
+"4. 安装时自动归档 Odoo 原生品牌属性（product.pa_brand），品牌统一改用 product.brand 管理\n"
+"5. 多语言支持，多公司支持\n"
+"6. 支持 Odoo 20,19,18,17,16,15,14,13,12, 企业版，社区版\n"
+msgstr ""
+"\n"
+"1. 独立品牌档案 product.brand：品牌名称、Logo、说明、业务伙伴、品牌产品数量\n"
+"2. 产品模板SPU增加品牌字段，产品列表/看板/搜索/表单视图显示与分组\n"
+"3. 销售订单行记录品牌，销售分析、采购分析报表支持按品牌分组统计\n"
+"4. 安装时自动归档 Odoo 原生品牌属性（product.pa_brand），品牌统一改用 product.brand 管理\n"
+"5. 多语言支持，多公司支持\n"
+"6. 支持 Odoo 20,19,18,17,16,15,14,13,12, 企业版，社区版\n"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_needaction
+msgid "Action Needed"
+msgstr "需要处理"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_ids
+msgid "Activities"
+msgstr "活动"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "活动异常标识"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_plans_ids
+msgid "Activity Plans"
+msgstr "活动计划"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_state
+msgid "Activity State"
+msgstr "活动状态"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "活动类型图标"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_attachment_count
+msgid "Attachment Count"
+msgstr "附件数量"
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_product__product_brand_id
@@ -32,7 +94,6 @@ msgstr "品牌名称"
 
 #. module: app_product_brand
 #: model:ir.actions.act_window,name:app_product_brand.action_open_brand_products
-#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__product_ids
 msgid "Brand Products"
 msgstr "品牌产品"
 
@@ -55,22 +116,66 @@ msgstr "说明"
 #. module: app_product_brand
 #: model:ir.model.fields,help:app_product_brand.field_product_brand__sequence
 msgid "Determine the display order"
-msgstr "确定显示顺序，值越小越靠前"
+msgstr "决定显示顺序，值越小越靠前"
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__display_name
+#: model:ir.model.fields,field_description:app_product_brand.field_product_template__display_name
+#: model:ir.model.fields,field_description:app_product_brand.field_purchase_report__display_name
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_report__display_name
 msgid "Display Name"
 msgstr "显示名称"
 
 #. module: app_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__id
-msgid "ID"
-msgstr ""
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_follower_ids
+msgid "Followers"
+msgstr "关注者"
 
 #. module: app_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_product_brand____last_update
-msgid "Last Modified on"
-msgstr "最后更改日"
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "关注者（业务伙伴）"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__has_message
+msgid "Has Message"
+msgstr "有消息"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_exception_icon
+msgid "Icon"
+msgstr "图标"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "表示异常活动的图标。"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__id
+#: model:ir.model.fields,field_description:app_product_brand.field_product_template__id
+#: model:ir.model.fields,field_description:app_product_brand.field_purchase_report__id
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_order_line__id
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_report__id
+msgid "ID"
+msgstr "ID"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "勾选后，新消息需要您处理。"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_has_error
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "勾选后，部分消息投递失败。"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_is_follower
+msgid "Is Follower"
+msgstr "是否关注"
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__write_uid
@@ -85,7 +190,7 @@ msgstr "更新时间"
 #. module: app_product_brand
 #: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_kanban
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__logo
@@ -93,14 +198,64 @@ msgid "Logo File"
 msgstr "Logo文件"
 
 #. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "Material Symbols 图标，例如 checklist"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_has_error
+msgid "Message Delivery error"
+msgstr "消息投递错误"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_ids
+msgid "Messages"
+msgstr "消息"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "我的活动截止时间"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "下一活动截止时间"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_summary
+msgid "Next Activity Summary"
+msgstr "下一活动摘要"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_type_id
+msgid "Next Activity Type"
+msgstr "下一活动类型"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_needaction_counter
+msgid "Number of Actions"
+msgstr "待处理动作数量"
+
+#. module: app_product_brand
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_has_error_counter
+msgid "Number of errors"
+msgstr "错误数量"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "需要处理的消息数量"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "投递错误的消息数量"
+
+#. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__products_count
 msgid "Number of products"
 msgstr "产品数量"
-
-#. module: app_product_brand
-#: model:ir.model.fields,help:app_product_brand.field_product_brand__message_unread_counter
-msgid "Number of unread messages"
-msgstr ""
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__partner_id
@@ -108,15 +263,32 @@ msgid "Partner"
 msgstr "业务伙伴"
 
 #. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_product_template
+msgid "Product"
+msgstr "产品"
+
+#. module: app_product_brand
 #: model:ir.actions.act_window,name:app_product_brand.action_open_single_product_brand
 #: model:ir.model,name:app_product_brand.model_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_sale_report__product_brand_id
 #: model:ir.model.fields,field_description:app_product_brand.field_purchase_report__product_brand_id
+#: model:ir.model.fields,field_description:app_product_brand.field_sale_report__product_brand_id
 #: model_terms:ir.ui.view,arch_db:app_product_brand.app_view_order_product_search
-#: model_terms:ir.ui.view,arch_db:app_product_brand.product_brand_search_form_view
 #: model_terms:ir.ui.view,arch_db:app_product_brand.app_view_purchase_order_search
+#: model_terms:ir.ui.view,arch_db:app_product_brand.product_brand_search_form_view
 msgid "Product Brand"
 msgstr "产品品牌"
+
+#. module: app_product_brand
+#: model:ir.module.module,summary:base.module_app_product_brand
+msgid ""
+"Product brand manager based on product.brand. 基于 product.brand "
+"的产品品牌管理，原生品牌规格属性安装后自动归档。"
+msgstr "基于 product.brand 的产品品牌管理，原生品牌规格属性安装后自动归档。"
+
+#. module: app_product_brand
+#: model:ir.module.module,shortdesc:base.module_app_product_brand
+msgid "Product Brand Manager,产品品牌管理"
+msgstr "产品品牌管理"
 
 #. module: app_product_brand
 #: model:ir.actions.act_window,name:app_product_brand.action_product_brand
@@ -125,9 +297,9 @@ msgid "Product Brands"
 msgstr "产品品牌"
 
 #. module: app_product_brand
-#: model:ir.model,name:app_product_brand.model_product_template
-msgid "Product Template"
-msgstr "产品"
+#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_tree
+msgid "product.brand"
+msgstr "产品品牌"
 
 #. module: app_product_brand
 #: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_form
@@ -136,19 +308,24 @@ msgid "Products"
 msgstr "产品"
 
 #. module: app_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_user_id
-msgid "Responsible User"
-msgstr ""
+#: model:ir.model,name:app_product_brand.model_purchase_report
+msgid "Purchase Report"
+msgstr "采购报告"
 
 #. module: app_product_brand
-#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_has_sms_error
-msgid "SMS Delivery error"
-msgstr ""
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__activity_user_id
+msgid "Responsible User"
+msgstr "负责人"
 
 #. module: app_product_brand
 #: model:ir.model,name:app_product_brand.model_sale_report
 msgid "Sales Analysis Report"
 msgstr "销售分析报告"
+
+#. module: app_product_brand
+#: model:ir.model,name:app_product_brand.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "销售订单行"
 
 #. module: app_product_brand
 #: model:ir.model.fields,help:app_product_brand.field_product_product__product_brand_id
@@ -160,14 +337,32 @@ msgstr "为产品选择一个品牌"
 #. module: app_product_brand
 #: model:ir.model.fields,help:app_product_brand.field_product_brand__partner_id
 msgid "Select a partner for this brand if any."
-msgstr "为品牌选择一个供应商"
+msgstr "为品牌选择一个业务伙伴（如有）。"
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__sequence
 msgid "Sequence"
-msgstr "排序"
+msgstr "序号"
 
 #. module: app_product_brand
-#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_tree
-msgid "product.brand"
-msgstr "产品.品牌"
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "短信投递错误"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"基于活动的状态\n"
+"逾期：已超过截止日期\n"
+"今天：活动日期为今天\n"
+"计划：未来活动。"
+
+#. module: app_product_brand
+#: model:ir.model.fields,help:app_product_brand.field_product_brand__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "记录上异常活动的类型。"
