@@ -94,6 +94,7 @@ msgstr "品牌名称"
 
 #. module: app_product_brand
 #: model:ir.actions.act_window,name:app_product_brand.action_open_brand_products
+#: model:ir.model.fields,field_description:app_product_brand.field_product_brand__product_tmpl_ids
 msgid "Brand Products"
 msgstr "品牌产品"
 
@@ -109,7 +110,6 @@ msgstr "创建时间"
 
 #. module: app_product_brand
 #: model:ir.model.fields,field_description:app_product_brand.field_product_brand__description
-#: model_terms:ir.ui.view,arch_db:app_product_brand.view_product_brand_form
 msgid "Description"
 msgstr "说明"
 
