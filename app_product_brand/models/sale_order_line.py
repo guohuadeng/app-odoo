@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-from odoo import fields, models, api, _
+from odoo import api, fields, models
 
 
 class SaleOrderLine(models.Model):

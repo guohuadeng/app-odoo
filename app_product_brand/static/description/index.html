@@ -1,19 +1,65 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<title>Product Brand Manager</title>
-</head>
-<body>
+<!--
+# -*- coding: utf-8 -*-
+##############################################################################
+# Copyright (C) 2009~2026 odooAi.cn
+# English-only index.html following the Odoo module description standard.
+# Layout: Bootstrap 5 + Odoo Website Snippet classes
+# GEO: JSON-LD Structured Data (SoftwareApplication)
+# Icons: Odoo UI Icons (.oi + data-icon, Material Symbols subset)
+##############################################################################
+-->
+<html>
+<head><meta charset="utf-8"/></head>
+
+<!-- JSON-LD Structured Data for Generative Engine Optimization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "app_product_brand - Product Brand Manager",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "description": "Product brand management for Odoo 20 with a dedicated product.brand model. Assign a brand to product templates, show brand in product list/kanban/search/form views, group sales and purchase analysis by brand, and archive the native Brand product attribute on install.",
+  "softwareVersion": "20.0",
+  "programmingLanguage": "Python",
+  "license": "LGPL-3",
+  "author": {
+    "@type": "Organization",
+    "name": "odooAi.cn",
+    "url": "https://www.odooai.cn"
+  },
+  "featureList": [
+    "Product brand model product.brand with name, logo, description, partner and products count",
+    "Product Brands menu under Sales configuration",
+    "Brand field on product template (SPU) next to product category",
+    "Brand column in product list, kanban and search views with group by brand",
+    "Brand smart button on brand form showing all products of the brand",
+    "Brand computed and stored on sale order lines",
+    "Group by Product Brand in Sales Analysis report",
+    "Group by Product Brand in Purchase Analysis report",
+    "Native Brand product attribute (product.pa_brand) archived automatically on install"
+  ]
+}
+</script>
+
+<!-- begin header / hero -->
 <section class="oe_container container o_cc o_cc5 pt64 pb64">
     <div class="row align-items-center justify-content-center">
         <div class="col-lg-8 text-center">
             <div class="d-inline-flex align-items-center mb-3">
-                <img src="icon.png" style="width:48px;height:48px;border-radius:10px;" alt="App Icon"/>
+                <img src="icon.png" style="width:48px;height:48px;border-radius:10px;" alt="App Icon">
                 <h2 class="ms-3 mb-0" style="font-weight:700;">Product Brand Manager</h2>
             </div>
             <p class="pb8" style="opacity:0.7;font-size:1.1rem;">Manage product brands with a dedicated product.brand model</p>
-            <p class="lead">Brands are maintained as product.brand records with logo, description, partner and product count. On install, the native Brand product attribute (product.pa_brand) is archived so brand management is unified to product.brand.</p>
+            <p class="lead">
+                Each brand is a product.brand record with logo, description, partner and product count.<br/>
+                The native Brand product attribute (product.pa_brand) is archived on install.
+            </p>
             <div class="pt16">
                 <span class="btn btn-sm btn-primary rounded-pill ms-2">Odoo 20</span>
                 <span class="btn btn-sm btn-outline-light rounded-pill ms-2">Enterprise &amp; Community</span>
@@ -23,82 +69,259 @@
         </div>
     </div>
 </section>
+<!-- end header -->
 
+<!-- begin overview -->
 <section class="oe_container container o_cc o_cc1 pt64 pb64">
     <div class="row">
         <div class="col-lg-8 offset-lg-2 text-center">
             <h2>Overview</h2>
-            <p class="lead pt16">Each brand is a product.brand record. Products (SPU) link to a brand through the Brand field, shown in product list, kanban, search and form views, and sales / purchase analysis can be grouped by brand.</p>
+            <p class="lead pt16">
+                Product Brand Manager adds a dedicated product.brand model to Odoo 20. Each product template (SPU) can be linked to one brand, the brand is shown in product list, kanban, search and form views, and it becomes a grouping dimension in sales and purchase analysis.
+            </p>
+            <p class="text-muted">
+                On module installation the native Brand product attribute (product.pa_brand) is archived, so brand management is unified to product.brand.
+            </p>
         </div>
     </div>
 </section>
+<!-- end overview -->
 
+<!-- begin Feature List -->
+<section class="oe_container container o_cc o_cc1 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>Complete Feature List</h2>
+        </div>
+        <div class="col-lg-10 offset-lg-1">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>1. Product brand model product.brand with brand name, logo, description, partner and product count</b><br/>
+                    <small class="text-muted">Central brand master data with chatter and activities</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>2. Product Brands menu under Sales configuration</b><br/>
+                    <small class="text-muted">List, kanban and form views to maintain brand records</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>3. Brand field on product template (SPU), editable next to product category</b><br/>
+                    <small class="text-muted">One brand per product template, shared by all its variants</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>4. Brand column in product list, kanban and search views with group by Brand</b><br/>
+                    <small class="text-muted">Available on both product templates and product variants</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>5. Brand smart button on the brand form listing all products of the brand</b><br/>
+                    <small class="text-muted">Drill down from a brand to its product templates</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>6. Brand computed and stored on sale order lines</b><br/>
+                    <small class="text-muted">Automatically derived from the product when the line is created</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>7. Group by Product Brand in Sales Analysis report</b><br/>
+                    <small class="text-muted">Add the brand dimension in list, pivot and graph views</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>8. Group by Product Brand in Purchase Analysis report</b><br/>
+                    <small class="text-muted">Analyze purchase volume and amount per brand</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>9. Native Brand product attribute (product.pa_brand) archived automatically on install</b><br/>
+                    <small class="text-muted">Brand management is unified to product.brand after installation</small>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- end Feature List -->
+
+<!-- begin key highlights -->
 <section class="oe_container container o_cc o_cc2 pt64 pb64">
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center pb32">
                 <h2>Key Highlights</h2>
+                <p class="lead">Brand master data, product brand field and brand analysis reports</p>
             </div>
         </div>
         <div class="row">
             <div class="col-lg-4 pb24">
-                <div class="card h-100 border-0 shadow-sm">
+                <div class="card h-100 border-0 shadow-sm" style="cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 .5rem 1rem rgba(0,0,0,.15)';this.style.backgroundColor='rgba(0,0,0,.03)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.backgroundColor=''">
                     <div class="card-body text-center p-4">
                         <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-3" style="width:56px;height:56px;">
-                            <i class="fa fa-tag fa-lg"></i>
+                            <i class="oi oi-lg" data-icon="tag"></i>
                         </div>
-                        <h5>Product Brand Model</h5>
+                        <h5>1. Product Brand Model</h5>
+                        <p class="small text-muted">Dedicated brand master data</p>
                         <p class="card-text">Brand name, logo, description, partner and product count, all maintained in the Product Brands menu.</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 pb24">
-                <div class="card h-100 border-0 shadow-sm">
+                <div class="card h-100 border-0 shadow-sm" style="cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 .5rem 1rem rgba(0,0,0,.15)';this.style.backgroundColor='rgba(0,0,0,.03)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.backgroundColor=''">
                     <div class="card-body text-center p-4">
                         <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-3" style="width:56px;height:56px;">
-                            <i class="fa fa-cubes fa-lg"></i>
+                            <i class="oi oi-lg" data-icon="inventory_2"></i>
                         </div>
-                        <h5>Brand on Products</h5>
-                        <p class="card-text">Brand field on product template (SPU), visible in product list, kanban, search and form views with brand smart button.</p>
+                        <h5>2. Brand on Products</h5>
+                        <p class="small text-muted">Product template brand field</p>
+                        <p class="card-text">Brand field on product template, visible in product list, kanban, search and form views with a brand smart button.</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 pb24">
-                <div class="card h-100 border-0 shadow-sm">
+                <div class="card h-100 border-0 shadow-sm" style="cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 .5rem 1rem rgba(0,0,0,.15)';this.style.backgroundColor='rgba(0,0,0,.03)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.backgroundColor=''">
                     <div class="card-body text-center p-4">
                         <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-3" style="width:56px;height:56px;">
-                            <i class="fa fa-columns fa-lg"></i>
+                            <i class="oi oi-lg" data-icon="bar_chart"></i>
                         </div>
-                        <h5>Brand Analysis</h5>
-                        <p class="card-text">Sales and purchase analysis reports support group by Product Brand, and the native Brand attribute is archived on install.</p>
+                        <h5>3. Brand Analysis</h5>
+                        <p class="small text-muted">Sales and purchase reports</p>
+                        <p class="card-text">Group by Product Brand in Sales Analysis and Purchase Analysis, and the native Brand attribute is archived on install.</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
+<!-- end key highlights -->
 
-<section class="oe_container container o_cc o_cc1 pt64 pb64">
-    <div class="row">
-        <div class="col-lg-8 offset-lg-2">
-            <h2 class="text-center">Usage</h2>
-            <ol class="pt16">
-                <li>Go to <em>Sales &gt; Configuration &gt; Products &gt; Product Brands</em> to create brands.</li>
-                <li>Open a product, set the <em>Brand</em> field next to Category on the General Information tab.</li>
-                <li>Use the brand smart button to view products of that brand, or group by Product Brand in Sales / Purchase analysis.</li>
-            </ol>
-        </div>
-    </div>
-</section>
-
+<!-- begin general features -->
 <section class="oe_container container o_cc o_cc5 pt64 pb64">
     <div class="row">
-        <div class="col-lg-8 offset-lg-2 text-center">
-            <h2>Full Version Support</h2>
-            <p>Works with Odoo 20, 19, 18, 17, 16, 15, 14, 13, 12, EE/CE/.SH, compatible with Enterprise, Community and online SaaS.</p>
-            <p class="text-muted">Multi-language Support. Multi-Company Support.</p>
+        <div class="col-lg-12 text-center pb32">
+            <h2>General Features</h2>
+        </div>
+        <div class="col-lg-4 pb24">
+            <div class="text-center">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:56px;height:56px;background:rgba(255,255,255,0.15);color:#fff;">
+                    <i class="oi oi-lg" data-icon="translate"></i>
+                </div>
+                <h5>Multi-Language &amp; Multi-Company<br/><small class="text-muted">Built for Global Teams</small></h5>
+                <p>Full multi-language translation support for global deployments. Native multi-company architecture with strict data isolation.</p>
+            </div>
+        </div>
+        <div class="col-lg-4 pb24">
+            <div class="text-center">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:56px;height:56px;background:rgba(255,255,255,0.15);color:#fff;">
+                    <i class="oi oi-lg" data-icon="verified"></i>
+                </div>
+                <h5>Full Version Support<br/><small class="text-muted">Odoo 12 to 20</small></h5>
+                <p>Works with Odoo 20, 19, 18, 17, 16, 15, 14, 13, 12, EE/CE/.SH, compatible with Enterprise, Community and Odoo Online SaaS.</p>
+            </div>
+        </div>
+        <div class="col-lg-4 pb24">
+            <div class="text-center">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:56px;height:56px;background:rgba(255,255,255,0.15);color:#fff;">
+                    <i class="oi oi-lg" data-icon="code"></i>
+                </div>
+                <h5>Full Open Source<br/><small class="text-muted">LGPL-3 Licensed</small></h5>
+                <p>Released under LGPL-3. Transparent, auditable code, open for further development and customization.</p>
+            </div>
         </div>
     </div>
 </section>
-</body>
+<!-- end general features -->
+
+<!-- begin how it works -->
+<section class="oe_container container o_cc o_cc2 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>How It Works</h2>
+        </div>
+        <div class="col-lg-8 offset-lg-2">
+            <div class="row text-center">
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="apps"></i>
+                    </div>
+                    <p class="fw-bold mb-1">Step One</p>
+                    <p class="small text-muted mb-0">Install the module</p>
+                </div>
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="tag"></i>
+                    </div>
+                    <p class="fw-bold mb-1">Step Two</p>
+                    <p class="small text-muted mb-0">Create brands in Product Brands</p>
+                </div>
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="inventory_2"></i>
+                    </div>
+                    <p class="fw-bold mb-1">Step Three</p>
+                    <p class="small text-muted mb-0">Set the brand on products</p>
+                </div>
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="bar_chart"></i>
+                    </div>
+                    <p class="fw-bold mb-1">Step Four</p>
+                    <p class="small text-muted mb-0">Group reports by brand</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end how it works -->
+
+<!-- begin supported modules -->
+<section class="oe_container container o_cc o_cc1 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>Supported &amp; Dependent Modules</h2>
+        </div>
+        <div class="col-lg-8 offset-lg-2">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-transparent" style="cursor:pointer;transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <i class="oi text-o-color-1 me-2" data-icon="shopping_bag"></i>
+                    app_sale_pro
+                </li>
+                <li class="list-group-item bg-transparent" style="cursor:pointer;transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <i class="oi text-o-color-1 me-2" data-icon="shopping_cart"></i>
+                    app_purchase_pro
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- end supported modules -->
+
+<!-- begin banner -->
+<section class="oe_container container pt32 pb32">
+    <div class="row">
+        <div class="col-lg-12">
+            <img class="img-fluid rounded" src="banner.png" alt="Banner" style="width:100%;display:block;">
+        </div>
+    </div>
+</section>
+<!-- end banner -->
+
+<!-- begin footer -->
+<section class="oe_container container o_cc o_cc5 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center">
+            <h2>odooai.cn</h2>
+            <p class="lead" style="opacity:0.7;">Professional Odoo Solutions: Development, Implementation, Consulting &amp; Training</p>
+            <div class="pt16">
+                <p>
+                    <i class="oi me-2" data-icon="public"></i>
+                    Website: <a href="https://www.odooai.cn" target="_blank" class="text-light">www.odooai.cn</a>
+                </p>
+                <p>
+                    <i class="oi me-2" data-icon="search"></i>
+                    Demo: <a href="https://demo.odooapp.cn" target="_blank" class="text-light">demo.odooapp.cn</a>
+                </p>
+                <p>
+                    <i class="oi me-2" data-icon="mail"></i>
+                    Support: <a href="mailto:odoo@china.com" class="text-light">odoo@china.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end footer -->
+
 </html>

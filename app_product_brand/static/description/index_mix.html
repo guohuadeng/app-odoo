@@ -1,0 +1,342 @@
+<!--
+# -*- coding: utf-8 -*-
+##############################################################################
+# Copyright (C) 2009~2026 odooAi.cn
+# Bilingual index_mix.html following the Odoo module description standard.
+# Layout: Bootstrap 5 + Odoo Website Snippet classes
+# GEO: JSON-LD Structured Data (SoftwareApplication)
+# Icons: Odoo UI Icons (.oi + data-icon, Material Symbols subset)
+##############################################################################
+-->
+<html>
+<head><meta charset="utf-8"/></head>
+
+<!-- JSON-LD Structured Data for Generative Engine Optimization -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "app_product_brand - Product Brand Manager",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "description": "Product brand management for Odoo 20 with a dedicated product.brand model. Assign a brand to product templates, show brand in product list/kanban/search/form views, group sales and purchase analysis by brand, and archive the native Brand product attribute on install.",
+  "softwareVersion": "20.0",
+  "programmingLanguage": "Python",
+  "license": "LGPL-3",
+  "author": {
+    "@type": "Organization",
+    "name": "odooAi.cn",
+    "url": "https://www.odooai.cn"
+  },
+  "featureList": [
+    "Product brand model product.brand with name, logo, description, partner and products count",
+    "Product Brands menu under Sales configuration",
+    "Brand field on product template (SPU) next to product category",
+    "Brand column in product list, kanban and search views with group by brand",
+    "Brand smart button on brand form showing all products of the brand",
+    "Brand computed and stored on sale order lines",
+    "Group by Product Brand in Sales Analysis report",
+    "Group by Product Brand in Purchase Analysis report",
+    "Native Brand product attribute (product.pa_brand) archived automatically on install"
+  ]
+}
+</script>
+
+<!-- begin header / hero -->
+<section class="oe_container container o_cc o_cc5 pt64 pb64">
+    <div class="row align-items-center justify-content-center">
+        <div class="col-lg-8 text-center">
+            <div class="d-inline-flex align-items-center mb-3">
+                <img src="icon.png" style="width:48px;height:48px;border-radius:10px;" alt="App Icon">
+                <h2 class="ms-3 mb-0" style="font-weight:700;">产品品牌管理 / Product Brand Manager</h2>
+            </div>
+            <p class="pb8" style="opacity:0.7;font-size:1.1rem;">用独立的 product.brand 模型管理产品品牌 / Manage product brands with a dedicated product.brand model</p>
+            <p class="lead">
+                每个品牌是一条 product.brand 档案，含 Logo、说明、业务伙伴和产品数量。<br/>
+                Each brand is a product.brand record with logo, description, partner and product count.<br/>
+                安装后原生品牌属性（product.pa_brand）自动归档，品牌统一由 product.brand 管理。<br/>
+                The native Brand product attribute (product.pa_brand) is archived on install.
+            </p>
+            <div class="pt16">
+                <span class="btn btn-sm btn-primary rounded-pill ms-2">Odoo 20</span>
+                <span class="btn btn-sm btn-outline-light rounded-pill ms-2">Enterprise &amp; Community / 企业版与社区版</span>
+                <span class="btn btn-sm btn-outline-light rounded-pill ms-2">Multi-Company / 多公司</span>
+                <span class="btn btn-sm btn-outline-light rounded-pill ms-2">Multi-Language / 多语言</span>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end header -->
+
+<!-- begin overview -->
+<section class="oe_container container o_cc o_cc1 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-8 offset-lg-2 text-center">
+            <h2>功能概述 / Overview</h2>
+            <p class="lead pt16">
+                产品品牌管理为 Odoo 20 增加独立的 product.brand 品牌档案模型。每个产品模板（SPU）可关联一个品牌，品牌会显示在产品列表、看板、搜索和表单视图中，并作为销售分析和采购分析的分组维度。
+            </p>
+            <p class="lead">
+                Product Brand Manager adds a dedicated product.brand model to Odoo 20. Each product template (SPU) can be linked to one brand, the brand is shown in product list, kanban, search and form views, and it becomes a grouping dimension in sales and purchase analysis.
+            </p>
+            <p class="text-muted">
+                模块安装后会自动归档 Odoo 原生品牌属性（product.pa_brand），品牌统一由 product.brand 管理。<br/>
+                On module installation the native Brand product attribute (product.pa_brand) is archived, so brand management is unified to product.brand.
+            </p>
+        </div>
+    </div>
+</section>
+<!-- end overview -->
+
+<!-- begin Feature List -->
+<section class="oe_container container o_cc o_cc1 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>完整功能列表 / Complete Feature List</h2>
+        </div>
+        <div class="col-lg-10 offset-lg-1">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>1. 独立的品牌档案对象 product.brand：品牌名称、Logo、说明、业务伙伴与品牌产品数量</b><br/>
+                    <small class="text-muted">Product brand model product.brand with brand name, logo, description, partner and product count</small><br/>
+                    <small class="text-muted">集中维护品牌主数据，支持关注者与活动记录 / Central brand master data with chatter and activities</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>2. 销售配置下新增产品品牌菜单</b><br/>
+                    <small class="text-muted">Product Brands menu under Sales configuration</small><br/>
+                    <small class="text-muted">列表、看板、表单视图维护品牌档案 / List, kanban and form views to maintain brand records</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>3. 产品模板（SPU）增加品牌字段，在产品表单品类旁直接选择</b><br/>
+                    <small class="text-muted">Brand field on product template (SPU), editable next to product category</small><br/>
+                    <small class="text-muted">一个产品模板设置一个品牌，其下所有变体共享 / One brand per product template, shared by all its variants</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>4. 产品列表、看板、搜索视图显示品牌，并支持按品牌搜索和分组</b><br/>
+                    <small class="text-muted">Brand column in product list, kanban and search views with group by Brand</small><br/>
+                    <small class="text-muted">产品模板与产品变体视图均可显示品牌 / Available on both product templates and product variants</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>5. 品牌表单提供智能按钮，一键查看该品牌下的全部产品</b><br/>
+                    <small class="text-muted">Brand smart button on the brand form listing all products of the brand</small><br/>
+                    <small class="text-muted">从品牌档案下钻到品牌产品模板列表 / Drill down from a brand to its product templates</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>6. 销售订单行自动带出并存储产品品牌</b><br/>
+                    <small class="text-muted">Brand computed and stored on sale order lines</small><br/>
+                    <small class="text-muted">订单行创建时按产品自动计算品牌 / Automatically derived from the product when the line is created</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>7. 销售分析报表支持按产品品牌分组统计</b><br/>
+                    <small class="text-muted">Group by Product Brand in Sales Analysis report</small><br/>
+                    <small class="text-muted">列表、透视表、图表视图均可使用品牌维度 / Add the brand dimension in list, pivot and graph views</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>8. 采购分析报表支持按产品品牌分组统计</b><br/>
+                    <small class="text-muted">Group by Product Brand in Purchase Analysis report</small><br/>
+                    <small class="text-muted">按品牌统计采购数量与金额 / Analyze purchase volume and amount per brand</small>
+                </li>
+                <li class="list-group-item bg-transparent" style="transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <b>9. 安装时自动归档原生品牌属性（product.pa_brand）</b><br/>
+                    <small class="text-muted">Native Brand product attribute (product.pa_brand) archived automatically on install</small><br/>
+                    <small class="text-muted">安装完成后品牌统一改用 product.brand 管理 / Brand management is unified to product.brand after installation</small>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- end Feature List -->
+
+<!-- begin key highlights -->
+<section class="oe_container container o_cc o_cc2 pt64 pb64">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center pb32">
+                <h2>核心亮点 / Key Highlights</h2>
+                <p class="lead">品牌档案、产品品牌字段与品牌维度分析 / Brand master data, product brand field and brand analysis reports</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 pb24">
+                <div class="card h-100 border-0 shadow-sm" style="cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 .5rem 1rem rgba(0,0,0,.15)';this.style.backgroundColor='rgba(0,0,0,.03)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.backgroundColor=''">
+                    <div class="card-body text-center p-4">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-3" style="width:56px;height:56px;">
+                            <i class="oi oi-lg" data-icon="tag"></i>
+                        </div>
+                        <h5>1. 独立品牌档案 / Product Brand Model</h5>
+                        <p class="small text-muted">product.brand 品牌主数据 / Dedicated brand master data</p>
+                        <p class="card-text">品牌名称、Logo、说明、业务伙伴和产品数量，在产品品牌菜单中集中维护。<br/>Brand name, logo, description, partner and product count, all maintained in the Product Brands menu.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 pb24">
+                <div class="card h-100 border-0 shadow-sm" style="cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 .5rem 1rem rgba(0,0,0,.15)';this.style.backgroundColor='rgba(0,0,0,.03)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.backgroundColor=''">
+                    <div class="card-body text-center p-4">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-3" style="width:56px;height:56px;">
+                            <i class="oi oi-lg" data-icon="inventory_2"></i>
+                        </div>
+                        <h5>2. 产品品牌字段 / Brand on Products</h5>
+                        <p class="small text-muted">产品模板关联品牌 / Product template brand field</p>
+                        <p class="card-text">产品模板增加品牌字段，产品列表、看板、搜索、表单视图可见，品牌表单提供产品智能按钮。<br/>Brand field on product template, visible in product list, kanban, search and form views with a brand smart button.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 pb24">
+                <div class="card h-100 border-0 shadow-sm" style="cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 .5rem 1rem rgba(0,0,0,.15)';this.style.backgroundColor='rgba(0,0,0,.03)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.backgroundColor=''">
+                    <div class="card-body text-center p-4">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-3" style="width:56px;height:56px;">
+                            <i class="oi oi-lg" data-icon="bar_chart"></i>
+                        </div>
+                        <h5>3. 品牌维度分析 / Brand Analysis</h5>
+                        <p class="small text-muted">销售与采购报表 / Sales and purchase reports</p>
+                        <p class="card-text">销售分析、采购分析支持按产品品牌分组统计，安装时自动归档原生品牌属性。<br/>Group by Product Brand in Sales Analysis and Purchase Analysis, and the native Brand attribute is archived on install.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end key highlights -->
+
+<!-- begin general features -->
+<section class="oe_container container o_cc o_cc5 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>通用特性 / General Features</h2>
+        </div>
+        <div class="col-lg-4 pb24">
+            <div class="text-center">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:56px;height:56px;background:rgba(255,255,255,0.15);color:#fff;">
+                    <i class="oi oi-lg" data-icon="translate"></i>
+                </div>
+                <h5>多语言与多公司<br/><small class="text-muted">Multi-Language &amp; Multi-Company</small></h5>
+                <p>完整的界面多语言翻译支持，原生多公司架构与严格的数据隔离。<br/>Full multi-language translation support for global deployments. Native multi-company architecture with strict data isolation.</p>
+            </div>
+        </div>
+        <div class="col-lg-4 pb24">
+            <div class="text-center">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:56px;height:56px;background:rgba(255,255,255,0.15);color:#fff;">
+                    <i class="oi oi-lg" data-icon="verified"></i>
+                </div>
+                <h5>全版本兼容<br/><small class="text-muted">Full Version Support</small></h5>
+                <p>支持 Odoo 20,19,18,17,16,15,14,13,12 企业版、社区版、在线 SaaS 版。<br/>Works with Odoo 20, 19, 18, 17, 16, 15, 14, 13, 12, EE/CE/.SH, compatible with Enterprise, Community and Odoo Online SaaS.</p>
+            </div>
+        </div>
+        <div class="col-lg-4 pb24">
+            <div class="text-center">
+                <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:56px;height:56px;background:rgba(255,255,255,0.15);color:#fff;">
+                    <i class="oi oi-lg" data-icon="code"></i>
+                </div>
+                <h5>代码完全开源<br/><small class="text-muted">Full Open Source</small></h5>
+                <p>采用 LGPL-3 协议发布，代码透明可审计，便于二次开发与定制。<br/>Released under LGPL-3. Transparent, auditable code, open for further development and customization.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end general features -->
+
+<!-- begin how it works -->
+<section class="oe_container container o_cc o_cc2 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>使用流程 / How It Works</h2>
+        </div>
+        <div class="col-lg-8 offset-lg-2">
+            <div class="row text-center">
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="apps"></i>
+                    </div>
+                    <p class="fw-bold mb-1">第一步 / Step One</p>
+                    <p class="small text-muted mb-0">安装模块 / Install the module</p>
+                </div>
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="tag"></i>
+                    </div>
+                    <p class="fw-bold mb-1">第二步 / Step Two</p>
+                    <p class="small text-muted mb-0">在品牌菜单创建品牌 / Create brands in Product Brands</p>
+                </div>
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="inventory_2"></i>
+                    </div>
+                    <p class="fw-bold mb-1">第三步 / Step Three</p>
+                    <p class="small text-muted mb-0">为产品选择品牌 / Set the brand on products</p>
+                </div>
+                <div class="col pb16">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-o-color-1 text-white mb-2" style="width:48px;height:48px;">
+                        <i class="oi" data-icon="bar_chart"></i>
+                    </div>
+                    <p class="fw-bold mb-1">第四步 / Step Four</p>
+                    <p class="small text-muted mb-0">按品牌分组分析报表 / Group reports by brand</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end how it works -->
+
+<!-- begin supported modules -->
+<section class="oe_container container o_cc o_cc1 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center pb32">
+            <h2>支持与依赖模块 / Supported &amp; Dependent Modules</h2>
+        </div>
+        <div class="col-lg-8 offset-lg-2">
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item bg-transparent" style="cursor:pointer;transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <i class="oi text-o-color-1 me-2" data-icon="shopping_bag"></i>
+                    app_sale_pro
+                </li>
+                <li class="list-group-item bg-transparent" style="cursor:pointer;transition:background-color .2s" onmouseover="this.style.backgroundColor='rgba(0,0,0,.05)'" onmouseout="this.style.backgroundColor=''">
+                    <i class="oi text-o-color-1 me-2" data-icon="shopping_cart"></i>
+                    app_purchase_pro
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- end supported modules -->
+
+<!-- begin banner -->
+<section class="oe_container container pt32 pb32">
+    <div class="row">
+        <div class="col-lg-12">
+            <img class="img-fluid rounded" src="banner.png" alt="Banner" style="width:100%;display:block;">
+        </div>
+    </div>
+</section>
+<!-- end banner -->
+
+<!-- begin footer -->
+<section class="oe_container container o_cc o_cc5 pt64 pb64">
+    <div class="row">
+        <div class="col-lg-12 text-center">
+            <h2>odooai.cn</h2>
+            <p class="lead" style="opacity:0.7;">专业Odoo服务伙伴-开发实施咨询培训全套解决方案 / Professional Odoo Solutions</p>
+            <div class="pt16">
+                <p>
+                    <i class="oi me-2" data-icon="public"></i>
+                    官网 / Website: <a href="https://www.odooai.cn" target="_blank" class="text-light">www.odooai.cn</a>
+                </p>
+                <p>
+                    <i class="oi me-2" data-icon="search"></i>
+                    演示 / Demo: <a href="https://demo.odooapp.cn" target="_blank" class="text-light">demo.odooapp.cn</a>
+                </p>
+                <p>
+                    <i class="oi me-2" data-icon="mail"></i>
+                    支持 / Support: <a href="mailto:odoo@china.com" class="text-light">odoo@china.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end footer -->
+
+</html>

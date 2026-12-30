@@ -14,7 +14,6 @@
     <!--action-->
     <record id="action_open_brand_products" model="ir.actions.act_window">
         <field name="name">Brand Products</field>
-        <field name="type">ir.actions.act_window</field>
         <field name="res_model">product.template</field>
         <field name="view_mode">kanban,form,list</field>
         <field name="domain">[('product_brand_id', '=', active_id)]</field>
@@ -22,7 +21,6 @@
 
     <record id="action_open_single_product_brand" model="ir.actions.act_window">
         <field name="name">Product Brand</field>
-        <field name="type">ir.actions.act_window</field>
         <field name="res_model">product.brand</field>
         <field name="view_mode">kanban,form,list</field>
         <field name="target">current</field>
