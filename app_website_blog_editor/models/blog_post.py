@@ -29,7 +29,8 @@ class BlogPost(models.Model):
                         # 设置为空值则用 社媒seo图
                         img_url = website.image_url(website, 'social_default_image')
                     else:
-                        img_url = vals.get('website_meta_og_img').replace(web_base_url, '').replace(website.domain, '')
+                        # 后台表单保存时 env.website 可能为空记录集，domain 为 False
+                        img_url = (vals.get('website_meta_og_img') or '').replace(web_base_url, '').replace(website.domain or '', '')
                     if img_url:
                         cover_properties = json.loads(rec.cover_properties)
                         cover_properties.update({
